@@ -1,0 +1,48 @@
+{
+  "events_read": 15,
+  "alerts": [
+    {
+      "rule": "AUTH-01",
+      "severity": "medium",
+      "timestamp": "2026-12-01T09:04:00+00:00",
+      "user": "alex",
+      "source_ip": "198.51.100.24",
+      "evidence": [
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ]
+    },
+    {
+      "rule": "AUTH-02",
+      "severity": "high",
+      "timestamp": "2026-12-01T09:04:30+00:00",
+      "user": "alex",
+      "source_ip": "198.51.100.24",
+      "evidence": [
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08"
+      ]
+    },
+    {
+      "rule": "AUTH-01",
+      "severity": "medium",
+      "timestamp": "2026-12-01T09:10:00+00:00",
+      "user": "ren",
+      "source_ip": "203.0.113.19",
+      "evidence": [
+        "E10",
+        "E11",
+        "E12",
+        "E13",
+        "E14"
+      ]
+    }
+  ]
+}
